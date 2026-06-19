@@ -1,0 +1,9 @@
+*.o
+*.out
+gemalauncher
+gamelauncher
+build/
+.DS_Store
+*.swp
+*.swo
+*~
